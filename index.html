@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biblioteca de Componentes Web</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <h1 class="titulo-principal">Biblioteca de Componentes Web</h1>
+
+  <!-- ===================== -->
+  <!-- Componente 3: Barra de navegación -->
+  <!-- ===================== -->
+  <nav>
+    <a href="#">Inicio</a>
+    <a href="#">Cursos</a>
+    <a href="#">Contacto</a>
+  </nav>
+
+  <main>
+
+    <!-- ===================== -->
+    <!-- Componente 1: Botón reutilizable -->
+    <!-- ===================== -->
+    <section class="seccion">
+      <h2>Componente 1: Botón reutilizable</h2>
+      <button class="btn">Aceptar</button>
+    </section>
+
+    <!-- ===================== -->
+    <!-- Componente 2: Tarjeta de información -->
+    <!-- ===================== -->
+    <section class="seccion">
+      <h2>Componente 2: Tarjeta de información</h2>
+      <div class="card">
+        <h2>Curso Diseño Web</h2>
+        <p>Diseño basado en componentes.</p>
+        <button class="btn">Inscribirse</button>
+      </div>
+    </section>
+
+    <!-- ===================== -->
+    <!-- Componente 4: Modal sencillo -->
+    <!-- ===================== -->
+    <section class="seccion">
+      <h2>Componente 4: Modal sencillo</h2>
+      <button onclick="abrir()">Abrir</button>
+      <div id="modal">
+        <h2>Hola</h2>
+        <button onclick="cerrar()">Cerrar</button>
+      </div>
+    </section>
+
+    <!-- ===================== -->
+    <!-- Componente 5: Tarjeta dinámica (generada con JS) -->
+    <!-- ===================== -->
+    <section class="seccion">
+      <h2>Componente 5: Tarjeta dinámica</h2>
+      <div id="contenedor"></div>
+    </section>
+
+    <!-- ===================== -->
+    <!-- Componente 6 (reto adicional): Tarjeta de perfil -->
+    <!-- ===================== -->
+    <section class="seccion">
+      <h2>Componente 6 (reto adicional): Tarjeta de perfil</h2>
+      <div class="perfil-card">
+        <div class="perfil-avatar">A</div>
+        <h3 class="perfil-nombre">Ana Torres</h3>
+        <p class="perfil-rol">Desarrolladora Frontend</p>
+        <button class="btn btn-perfil" onclick="seguirPerfil(this)">Seguir</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
